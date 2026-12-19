@@ -25,6 +25,8 @@
 
 ## 一键安装
 
+**[点此直接下载 video-digest-2.0.0.zip](https://github.com/lgg-cn/agy-video-digest/releases/download/v2.0.0/video-digest-2.0.0.zip)**
+
 **前置要求**：Python 3.8+、Antigravity 桌面端（插件通过内置 Node 启动 `scripts/start.mjs`，无需额外安装 npm 或 pip 包）。
 
 1. 下载最新 Release 的 `video-digest-2.0.0.zip` 并解压。
